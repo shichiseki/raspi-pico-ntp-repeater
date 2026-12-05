@@ -1,0 +1,21 @@
+[
+  {
+    "label": "Pico: run (mount)",
+    "command": "mpremote mount . run main.py",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Pico: deploy",
+    "command": "mpremote fs cp -r lib : + fs cp main.py : + reset",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always"
+  },
+  {
+    "label": "Pico: ls",
+    "command": "mpremote fs ls : + fs ls :lib",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

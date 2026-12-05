@@ -1,0 +1,9 @@
+line-length = 120
+extend-exclude = ["typings"]
+
+[lint]
+# E/F: 標準のエラー, I: import の並び替え
+select = ["E", "F", "I"]
+
+[format]
+quote-style = "double"

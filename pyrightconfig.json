@@ -1,0 +1,7 @@
+{
+    "typeCheckingMode": "basic",
+    "stubPath": "typings",
+    "typeshedPath": "typings",
+    "reportMissingModuleSource": "none",
+    "exclude": ["typings", "**/__pycache__", ".vscode", ".zed"]
+}
